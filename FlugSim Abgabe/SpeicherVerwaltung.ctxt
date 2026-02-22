@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=SpeicherVerwaltung
+comment0.text=\r\n\ -\ Zeile\ 1\:\ Netzstruktur\ (z.B.\ "12,20,20,6")\r\n\ -\ Folgende\ Zeilen\:\ Schichten\ mit\ Gewichten\ und\ Biases\r\n
+comment1.params=netz\ dateiname
+comment1.target=void\ netzSpeichern(NeuronalesNetz,\ java.lang.String)
+comment2.params=dateiname
+comment2.target=NeuronalesNetz\ netzLaden(java.lang.String)
+comment3.params=writer\ netz
+comment3.target=void\ schreiberStruktur(java.io.PrintWriter,\ NeuronalesNetz)
+comment4.params=writer\ netz
+comment4.target=void\ schreibeParameter(java.io.PrintWriter,\ NeuronalesNetz)
+comment5.params=scanner
+comment5.target=java.util.List\ leseStruktur(java.util.Scanner)
+comment6.params=scanner\ netz
+comment6.target=void\ leseParameter2(java.util.Scanner,\ NeuronalesNetz)
+numComments=7

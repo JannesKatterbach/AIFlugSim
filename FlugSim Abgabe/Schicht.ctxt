@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Schicht
+comment1.params=pEingabe\ pAnzahl
+comment1.target=Schicht(int,\ int)
+comment10.params=pBiases
+comment10.target=void\ setBiases(double[])
+comment2.params=
+comment2.target=void\ initialisiere()
+comment3.params=inputs
+comment3.target=double[]\ berechneAusgabe(double[])
+comment4.params=x
+comment4.target=double\ sigmoid(double)
+comment5.params=
+comment5.target=double[][]\ getGewichte()
+comment6.params=
+comment6.target=double[]\ getBiases()
+comment7.params=
+comment7.target=int\ getNeuronenAnzahl()
+comment8.params=
+comment8.target=int\ getEingabeGroesse()
+comment9.params=pGewichte
+comment9.target=void\ setGewichte(double[][])
+numComments=11

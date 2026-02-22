@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=EigenesRL4
+comment1.params=pNetz\ pSimulator
+comment1.target=EigenesRL4(NeuronalesNetz,\ FlugsimulatorKern)
+comment2.params=
+comment2.target=void\ trainiere()
+comment3.params=
+comment3.target=void\ resetEpisode()
+comment4.params=aktuelleFitness
+comment4.target=void\ anpassen(double)
+comment5.params=
+comment5.target=void\ waehleZufaelligeModifikationen()
+comment6.params=richtung
+comment6.target=void\ anwenden(double)
+comment7.params=netz
+comment7.target=double\ bewerte(NeuronalesNetz)
+numComments=8

@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Lernen
+comment1.params=pNetz\ pSimulator
+comment1.target=Lernen(NeuronalesNetz,\ FlugsimulatorKern)
+comment2.params=
+comment2.target=void\ trainiere()
+comment3.params=netz
+comment3.target=double\ bewerte(NeuronalesNetz)
+comment4.params=
+comment4.target=void\ resetteSimulator()
+comment5.params=
+comment5.target=void\ zeigeStatistik()
+comment6.params=
+comment6.target=double\ gibBesteFitness()
+comment7.params=
+comment7.target=int\ gibIteration()
+comment8.params=
+comment8.target=int\ gibMaxIterationen()
+comment9.params=max
+comment9.target=void\ setzeMaxIterationen(int)
+numComments=10
